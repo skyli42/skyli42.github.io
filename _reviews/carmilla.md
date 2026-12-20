@@ -1,9 +1,9 @@
 ---
 layout: post
-title:  " Carmilla (1872)"
+title:  "Carmilla (1872)"
 date:   2026-11-06
 categories: jekyll update
-post_url: 
+post_url: carmilla
 ---
 
 ![cover](/assets/covers/carmilla.jpg#left)
