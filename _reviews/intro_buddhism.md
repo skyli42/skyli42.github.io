@@ -6,7 +6,7 @@ categories: jekyll update
 post_url: introbuddhism
 ---
 
-![cover](/assets/covers/introduction_buddhism.jpg.png#left)
+![cover](/assets/covers/introduction_buddhism.jpg#left)
 
 **Author**: Peter Harvey
 
