@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "An Introduction to Buddhism: Teachings, History and Practices (1990/2013)"
-date: 2026
+date: 2026-12-29
 categories: jekyll update
 post_url: introbuddhism
 ---
